@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm devang patoliya 👋
 ### 🚀 Full-Stack Website Developer | Crafting Digital Experiences
 
 I am a passionate website developer focused on building fast, responsive, and user-centric web applications. I love turning complex problems into elegant, clean code. Whether it's pixel-perfect frontends or scalable backends, I'm always eager to learn and build.
